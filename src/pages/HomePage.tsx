@@ -121,7 +121,7 @@ export default function HomePage() {
               imageAlt: "Aesthetic net tote bag, sustainable fashion"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-minimalist-lifestyle_23-2149743870.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-minimalist-lifestyle_23-2149743870.jpg?_wi=1",
               imageAlt: "three tote bags hanging on wall",
               caption: "GreenLoop Alliance"
             },
