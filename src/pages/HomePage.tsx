@@ -1,6 +1,6 @@
 import HeroWordmarkWindow from "@/components/sections/hero/HeroWordmarkWindow";
 import MetricsStickerBand from "@/components/sections/metrics/MetricsStickerBand";
-import TestimonialVideoCoverflow from "@/components/sections/testimonial/TestimonialVideoCoverflow";
+import MaskedLineQuoteCarousel from "@/components/showcase/MaskedLineQuoteCarousel";
 import GalleryCornerMasks from "@/components/sections/gallery/GalleryCornerMasks";
 import FaqSlashList from "@/components/sections/faq/FaqSlashList";
 import ContactReserveForm from "@/components/sections/contact/ContactReserveForm";
@@ -67,8 +67,8 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="testimonial" data-webild-section="TestimonialVideoCoverflow" data-webild-section-id="TestimonialVideoCoverflow-1" data-section="testimonial">
-        <TestimonialVideoCoverflow
+      <div id="testimonial" data-webild-section="MaskedLineQuoteCarousel" data-webild-section-id="MaskedLineQuoteCarousel-1" data-section="testimonial">
+        <MaskedLineQuoteCarousel
           label="Love from You"
           title="What Our Community Says"
           items={[
