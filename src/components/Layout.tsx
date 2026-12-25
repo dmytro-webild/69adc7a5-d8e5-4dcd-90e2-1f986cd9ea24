@@ -48,7 +48,7 @@ export default function Layout() {
           emailLabel="Email address"
           emailPlaceholder="your.email@example.com"
           submitText="Subscribe Now"
-          imageSrc="https://img.b2bpic.net/free-photo/still-life-minimalist-lifestyle_23-2149743870.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/still-life-minimalist-lifestyle_23-2149743870.jpg?_wi=2"
           imageAlt="Artisan organic cotton tote bags hanging on a minimal display wall"
           caption="/Sustainable artisan apparel & tote bags"
           columns={[
